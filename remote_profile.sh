@@ -1,0 +1,11 @@
+RED="\033[1;31m"
+GREEN="\033[32m"
+YELLOW="\033[33m"
+BLUE="\033[1;34m"
+PURPLE="\033[1;35m"
+CYAN="\033[1;36m"
+WHITE="\033[1;37m"
+BOLD=""
+RESET="\033[m"
+
+export PS1="\[${BOLD}${CYAN}\][\h] \[${BOLD}${YELLOW}\]\u \[$WHITE\]in \[$BLUE\]\w \[$RESET\]$ "
